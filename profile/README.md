@@ -2,7 +2,7 @@
 <h1 align= "center">AI-Native Kubernetes Management Platform</h1>
 <p align= "center">Kubernetes is powerful but complex. Devtron unifies app and infrastructure management with an AI teammate to simplify operations and accelerate delivery.</p>
 </p>
-<img src="https://raw.githubusercontent.com/devtron-labs/.github/main/assets/devtron-hero-image.png"></img>
+<img src="https://raw.githubusercontent.com/devtron-labs/.github/main/assets/devtron-hero-image.webp"></img>
 
 <h1>Getting Started 🚀</h1>
 <p>Kick-start your Kubernetes deployment journey with Devtron</p>
